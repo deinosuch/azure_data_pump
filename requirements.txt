@@ -1,0 +1,8 @@
+# Uncomment to enable Azure Monitor OpenTelemetry
+# Ref: aka.ms/functions-azure-monitor-python
+# azure-monitor-opentelemetry
+
+azure-functions>=1.18
+requests>=2.32,<3
+urllib3>=2,<3
+pyodbc>=5.2,<6
